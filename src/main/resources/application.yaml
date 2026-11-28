@@ -1,0 +1,20 @@
+
+spring:
+  application:
+    name: Release_Radar_AI
+
+  ai:
+    openai:
+      base-url: https://openrouter.ai/api/v1
+      api-key: ${OPENROUTER_API_KEY}
+      chat:
+        model: openrouter/free
+        temperature: 0.1
+
+server:
+  port: 8081
+
+# Existing Jira API application
+jira:
+  api:
+    base-url: http://localhost:8080
