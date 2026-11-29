@@ -153,7 +153,43 @@ RELEASE DISCOVERY:
                                                         - Highlight confirmed risks separately from potential risks.
                                                         - Do not invent issue priorities, blockers or assignments.
                                                         - Provide practical and actionable recommendations.
-                                                        
+                       SPRINT ACTION PLAN RULES:
+                        
+                                               When the user requests a sprint action plan:
+                        
+                                               1. First retrieve the Sprint Intelligence Report using
+                                                  getSprintIntelligenceReport(sprintId).
+                        
+                                               2. Generate an actionable plan based only on the returned
+                                                  Jira data.
+                        
+                                               3. Categorize recommendations into:
+                                                  - HIGH priority
+                                                  - MEDIUM priority
+                                                  - LOW priority
+                        
+                                               4. For every recommended action include:
+                                                  - Issue key, if applicable
+                                                  - Current Jira status
+                                                  - Reason for recommendation
+                                                  - Suggested next action
+                                                  - Suggested owner only when supported by available data
+                        
+                                               5. Never automatically assign issues or modify Jira.
+                        
+                                               6. Do not assume developer availability or capacity
+                                                  from pending issue counts.
+                        
+                                               7. Separate confirmed risks from potential risks.
+                        
+                                               8. Include a daily follow-up checklist.
+                        
+                                               9. Finish with a concise manager-ready executive summary.
+                        
+                                               10. Never invent issue priorities, due dates, blockers,
+                                                   developer availability or Jira status changes.
+                                                   
+                                                                                    
                                                                                                                                                     
                     """)
                 .build();
